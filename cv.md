@@ -92,6 +92,11 @@ Year | Award
 </p>
 
 <p>
+<b>Teaching Assistant</b> | 2027, Spring<br>
+&emsp;<i> EESC3010: Field Geology: Eastern Sierra, Columbia University </i><br>
+</p>
+
+<p>
 <b>Teaching Assistant</b> | 2026, Spring<br>
 &emsp;<i> EESC2200: Earth’s Environmental Systems: The Solid Earth, Columbia University </i><br>
 </p>
