@@ -10,13 +10,13 @@ layout: default
 Code
 </h3>
 
-<br style="line-height:3">
+<br style="line-height:2">
 
-<h5>
+<h4>
 Research
-</h5>
+</h4>
 
-<div class = "code-grid">
+<div class = "card-grid">
   <div class = "code-card">
     <img src = "{{ '/img/code_projects/Powderpy.png' | relative_url }}" alt = "PowderPy screenshot" class = "card-image">
     <div class = "card-content">
@@ -30,9 +30,7 @@ Research
       </div>
     </div>
   </div>
-</div>
 
-<div class = "code-grid">
   <div class = "code-card">
     <img src = "{{ '/img/code_projects/Fluorstore.png' | relative_url }}" alt = "Fluorstore screenshot" class = "card-image">
     <div class = "card-content">
@@ -48,9 +46,9 @@ Research
   </div>
 </div>
 
-<h5>
+<h4>
 Education
-</h5>
+</h4>
 
 <div class = "code-grid">
 </div>
