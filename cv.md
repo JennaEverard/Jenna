@@ -26,10 +26,15 @@ CV
 
 <br style="line-height:1">
 
-<p><strong><u>Past Research Experience</u></strong></p>
+<p><strong><u>Research Experience</u></strong></p>
 
 <p>
-<b>SAFOD Project Curator</b> | 2023 - Present<br>
+<b>Graduate Student Researcher</b> | 2023 - Present<br>
+&emsp;<i> Lamont-Doherty Earth Observatory, Columbia University </i><br>
+</p>
+
+<p>
+<b>SAFOD Project Curator</b> | 2023 - 2025<br>
 &emsp;<i> IODP Gulf Coast Repository, Texas A&M </i><br>
 </p>
 
