@@ -46,6 +46,12 @@ Research
   </div>
 </div>
 
+<br style="line-height:1">
+
+<hr>
+
+<br style="line-height:1">
+
 <h4>
 Education
 </h4>
