@@ -1,0 +1,130 @@
+/* ================================
+   FORMATTING FOR CODE CARDS
+================================ */
+
+/* Making Layout Responsive */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin: 20px 0;
+}
+
+@media (max-width: 850px) {
+    .card-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* The Code Cards */
+
+.code-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.code-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.10);
+}
+
+/* Code Card Content */
+
+.card-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card-content h4 {
+    margin: 10px 0;
+    font-size: 1.1em;
+}
+
+.card-content p {
+    font-size: 0.9em;
+    line-height: 1.5;
+    margin: 0 0 18px 0;
+}
+
+/* Coding Language Tags */
+
+.code-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.tag {
+    font-size: 0.72em;
+    padding: 3px 9px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.tag-python {
+    background: #dcecff;
+    color: #245b91;
+}
+
+.tag-html {
+    background: #ffe5d6;
+    color: #c45116;
+}
+
+.tag-css {
+    background: #e6e6fa;
+    color: #4b4b9a;
+}
+
+.tag-javascript {
+    background: #fff3c4;
+    color: #8a6d00;
+}
+
+.tag-r {
+    background: #dcecff;
+    color: #276dc3;
+}
+
+/* Code External Links */
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: auto;
+    padding-top: 12px;
+    font-size: 0.9em;
+}
+
+.project-links a {
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.project-links a:hover {
+    text-decoration: underline;
+}
+
