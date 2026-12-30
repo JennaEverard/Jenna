@@ -64,6 +64,8 @@ CV
 
 Year | Award
 -----|-------
+2026 | SODCO Travel Award ($2,400)
+2026 | Best Logging Project, ECORD Summer School
 2025 | IODP Expedition 405 Post-Expedition Activity Award ($19,999)
 2024 | NSF GRFP ($159,000)
 2024 | NSF/GSA Graduate Student Geoscience Research Grant ($2,500)
@@ -76,16 +78,17 @@ Year | Award
 
 <br style="line-height:1">
 
-<p><strong><u>Teaching & Mentoring Experience</u></strong></p>
+<p><strong><u>Teaching Experience</u></strong></p>
+
+<p>
+<b>Scientist in Residence</b> | 2026 - Present<br>
+&emsp;<i> New York Academy of Sciences </i><br>
+&emsp; Placement: P.S. 206Q The Horace Harding School, 4th Grade Earth Science
+</p>
 
 <p>
 <b>Teaching Assistant</b> | 2026, Spring<br>
 &emsp;<i> EESC2200: Earth’s Environmental Systems: The Solid Earth, Columbia University </i><br>
-</p>
-
-<p>
-<b>Co-mentor</b> | 2025 - 2026<br>
-&emsp;<i> Senior Thesis Student, Columbia University </i><br>
 </p>
 
 <p>
@@ -118,38 +121,64 @@ Year | Award
 &emsp;<i> Community of Volunteer Educators, NYC </i><br>
 </p>
 
+<p><strong><u>Mentoring Experience</u></strong></p>
+
+<p>
+<b>Research Mentor</b> | 2026 <br>
+&emsp;<i> Undergraduate Research Intern, Barnard College </i><br>
+&emsp; Project: Characterization of fluid-associated fluorite and calcite from fault zones in the Mojave Desert
+</p>
+
+<p>
+<b>Research Mentor</b> | 2026, Summer<br>
+&emsp;<i> REU Summer Intern, LDEO </i><br>
+&emsp; Project: Clay Mineralogy & K/Ar Geochronology of Pacific Plate sediment entering the Japan Trench
+</p>
+
+<p>
+<b>Research Mentor</b> | 2026, Summer<br>
+&emsp;<i> REU Summer Intern, LDEO </i><br>
+&emsp; Project: Clay Mineralogy and K/Ar Ages of sediments from Expedition 343 (JFAST)
+</p>
+
+<p>
+<b>Research Mentor</b> | 2025 - 2026<br>
+&emsp;<i> Senior Thesis Student, Columbia University </i><br>
+&emsp; Thesis: Examining the Timing and Source of Fluorite Deposits along the Rio Grande Rift, New Mexico <br>  
+</p>
+
 <br style="line-height:1">
 
 <p><strong><u>Leadership & Community Involvement</u></strong></p>
 
 <p>
-<b>President</b> | 2025 - Present<br>
-&emsp;<i> Graduate Student Committee, Columbia University </i><br>
+<b>Graduate Student Committee</b> | Columbia University<br>
+&emsp;<i>2026 - 2027: Social Chair</i><br>
+&emsp;<i>2025 - 2026: President</i><br>
+&emsp;<i>2024 - 2025: Graduate Planning Committee Liaison</i><br>
+&emsp;<i>2023 - 2024: Diversity Chair</i><br>
 </p>
 
 <p>
-<b>Rock & Mineral Collection Curator</b> | 2024 - Present<br>
-&emsp;<i> Department of Earth and Environmental Sciences, Columbia University </i><br>
+<b>Colloquium Committee</b> | Columbia University<br>
+&emsp;<i>2024 - 2026: Geochemistry Representative</i><br>
 </p>
 
 <p>
-<b>Graduate Planning Committee Liaison</b> | 2024 - 2025<br>
-&emsp;<i> Graduate Student Committee, Columbia University </i><br>
+<b>Department of Earth & Environmental Sciences</b> | Columbia University<br>
+&emsp;<i>2026: Open House Booth Volunteer </i><br>
+&emsp;<i>2024 - 2026: Rock & Mineral Collection Curator </i><br>
 </p>
 
 <p>
-<b>Diversity Chair</b> | 2023 - 2024<br>
-&emsp;<i> Graduate Student Committee, Columbia University </i><br>
+<b>Department of Computer Science</b> | Columbia University<br>
+&emsp;<i>2022: Technical Editor</i><br>
 </p>
 
 <p>
-<b>Technical Editor</b> | 2022<br>
-&emsp;<i> Department of Computer Science, Columbia University </i><br>
-</p>
-
-<p>
-<b>Executive Director</b> | 2021 - 2023<br>
-&emsp;<i> Columbia University Ballet Ensemble </i><br>
+<b>Columbia University Ballet Ensemble</b> | Columbia University<br>
+&emsp;<i>2021 - 2023: Executive Director</i><br>
+&emsp;<i>2020 - 2021: Assistant Executive Director</i><br>
 </p>
 
 <br style="line-height:1">
