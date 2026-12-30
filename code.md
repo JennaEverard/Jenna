@@ -24,7 +24,7 @@ Research
         <span class = "tag tag-python">Python</span>
       </div>
       <h4>PowderPy</h4>
-      <p>[description]</p>
+      <p>Python GUI for processing and analyzing XRD data. Features include baseline removal, peak identification, phase matching, and clay specific peak decompositions</p>
       <div class = "project-links">
         <a href = "https://github.com/JennaEverard/powderpy" target = "_blank">GitHub ↗</a>
       </div>
@@ -38,7 +38,7 @@ Research
         <span class = "tag tag-r">R</span>
       </div>
       <h4>FluorStore</h4>
-      <p>[description]</p>
+      <p>Front-end webapp for managing the Stony Brook/LDEO FRES Fluorite Project Database</p>
       <div class = "project-links">
         <a href = "https://github.com/JennaEverard/FluorStore" target = "_blank">GitHub ↗</a>
       </div>
