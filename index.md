@@ -24,12 +24,26 @@ About
 <br style="line-height:3">
 
 <h3>
-Recent News
+News & Updates
 </h3>
 
-- Dr. Laura Guertin invited me to record [an episode for her podcast 'Tales From the Deep: Stories of Scientific Ocean Drilling](https://archive.storycorps.org/interviews/i-dont-think-younger-me-would-have-believed-i-would-have-the-opportunity-to-do-something-like-this-and-how-strong-of-a-community-it-is/). We had such a fun conversation! Check it out to hear all about scientific drilling - from the San Andreas Fault to the Japan Trench.
+<h5>2026</h5>
 
-- I just got back from two months at sea as part of IODP Expedition 405: JTRACK where we were drilling through the fault zone off the coast of Japan. Lots more exciting content to come soon, but for now, check out this interview I did for the [Oral Histories of Scientific Ocean Drilling project](https://talesofoceanscience.com/jenna-everard/)
+- **Dec:** My students and I are off to AGU! On Wednesday morning, [Carmen](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2069542) and [Zara](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2069556) will be presenting posters about clay mineralogy and K/Ar geochronology in the Japan Trench and [Katie](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2081772) will be presenting about REE analyses, U/Pb dating of fluorites, and K/Ar dating of fault gouge from the Mojave Desert. On Wednesday afternoon, I'll be [giving a talk](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2080210) on geochronologic records of trench-breaching shallow slip in the Japan Trench, compiling our new results from JFAST and JTRACK.
+
+- **Mar-May:** Another successful spring field season. In March, we spent a week in Arizona and Nevada exploring possible targets for sampling fluorites. In May, we took our students for a week in Eastern California exploring faults (and more fluorite of course!).
+
+<h5>2025</h5>
+
+- **Dec:** Attending AGU a new way this year - as an exhibitor running the NSF open access marine sample repository booth!
+
+- **Oct:** A month full of scientific drilling. From the Expedition 405 post-cruise meeting in Sendai to talking about SAFOD and continental scientific drilling at GSA in San Antonio.
+
+- **Mar:** Dr. Laura Guertin invited me to record [an episode for her podcast 'Tales From the Deep: Stories of Scientific Ocean Drilling](https://archive.storycorps.org/interviews/i-dont-think-younger-me-would-have-believed-i-would-have-the-opportunity-to-do-something-like-this-and-how-strong-of-a-community-it-is/). We had such a fun conversation! Check it out to hear all about scientific drilling - from the San Andreas Fault to the Japan Trench.
+
+<h5>2024</h5>
+
+- **Nov:** I just got back from two months at sea as part of IODP Expedition 405: JTRACK where we were drilling through the fault zone off the coast of Japan. Lots more exciting content to come soon, but for now, check out this interview I did for the [Oral Histories of Scientific Ocean Drilling project](https://talesofoceanscience.com/jenna-everard/)
 
 
 <br style="line-height:3">
