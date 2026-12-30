@@ -17,9 +17,19 @@ The San Andreas Fault Observatory at Depth
 
 &nbsp;&nbsp;&nbsp;&nbsp;Earthquakes pose significant hazards worldwide, yet many important fault zones are poorly characterized and their seismic histories unclear due to the long gaps between large earthquakes. One such major fault is the San Andreas Fault, a strike slip fault located along California's western coast. A unique opportunity to study its central section is the San Andreas Fault Observatory at Depth (SAFOD), a 3.2 km drillhole intercepting regions of seismicity at depth with near complete recovery of material from active fault strands. Although the northern and southern locked sections of the fault have hosted significant rupture, this central section is a creeping fault, a form not typically associated with large earthquakes. However, pilot work on SAFOD bulk samples suggests otherwise.
 
-
 &nbsp;&nbsp;&nbsp;&nbsp;Radiometric dating is a powerful approach to calculate a sample age, informing detailed histories of deposition, fluid flow, and tectonics, such as those captured by SAFOD. A common chronometer is potassium-argon (K/Ar) dating, which uses a portion of the branched decay of radioactive K-40 into its noble gas daughter product Ar-40*. Commonly, the target is potassium-containing clays, as the elevated temperatures in the rupture reset their K/Ar ages by the formation of new minerals and the alteration of existing minerals. I aim to leverage clay mineralogy measurements in tandem with K/Ar ages to better assess the timing and risk of seismicity in the region.
 
+<br style="line-height:3">
+
+<img src="./img/IODPExp405.JPG" alt="IODP Expedition 405 Group Photo">
+
+<h4>
+Japan Trench Seismicity and Shallow Tsunamigenic Slip
+</h4>
+
+&nbsp;&nbsp;&nbsp;&nbsp;The 2011 Tohoku-Oki earthquake upended modern seismic models with exceptionally large shallow slip that ruptured to the trench. To improve earthquake and tsunami risk models for the region, we must improve our understanding of the mechanisms and causes of such shallow slip. Two IODP expeditions - Expedition 343 JFAST in 2012 and Expedition 405 JTRACK in 2024 - collected sediment cores through both the incoming Pacific Plate and the trench, the latter recovering material directly from the plate boundary fault zone.
+
+&nbsp;&nbsp;&nbsp;&nbsp;I aim to construct a chronological record of past shallow tsunamigenic earthquakes at the Japan Trench using high resolution clay mineralogy and K/Ar dating. Ultimately, this work will contribute to understanding the evolution of clays during subduction of faulting and its implications for fault rupture in the Japan Trench and other seismically-active areas.
 
 <br style="line-height:3">
 
@@ -32,6 +42,16 @@ Fluorite Deposits Along the Rio Grande Rift
 &nbsp;&nbsp;&nbsp;&nbsp;The North American Cordillera, stretching the vast distance from Canada down through Mexico, was formed from a period of intense crustal compaction and orogenic events, followed by extension and orogenic collapse which created the topography we see today. Such zones of rifting and faulting are correlated with bands of mineralization of economically important ore, making them the focus areas for a variety of both researchers and professionals. However, the timing of and forces that drove such tectonics and related collapse remain a point of debate.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Within the North American Cordillera, I focus on one portion: that of the Rio Grande Rift within Central and Eastern New Mexico. An area of significant past mining, historic records indicate the common occurrence of mineralized veins of fluorite and galena along northeast trending faults. Thus, I trace fluorite deposits across New Mexico in order to determine the timing and source of the fluids which precipitated them. Data collected will be fed into models to establish a more accurate understanding of the tectonic and volcanic history of North America.
+
+<br style="line-height:3">
+
+<hr>
+
+<br style="line-height:3">
+
+<h3>
+Past Research
+</h3>
 
 <br style="line-height:3">
 
@@ -48,26 +68,6 @@ Neon Dating of Iron Oxides
 &nbsp;&nbsp;&nbsp;&nbsp;<b>Application 1:</b> The Great Unconformity represents approximately a billion years of missing geologic record, yet the timing of the erosion that formed the Great Unconformity remains unclear, as is the process(es) that caused it. Stratigraphically associated with the formation of the Great Unconformity, the Tavakaiv sandstone injectites in Colorado provide an opportunity for constraining the history of erosion in the region. I will apply (U-Th)/Ne dating to hematite veins in these injectites in order to refine the nature and timing of erosion below the Great Unconformity.
 
 &nbsp;&nbsp;&nbsp;&nbsp;<b>Application 2:</b> The Paradox Basin is a Paleozoic Basin in the Southwestern United States that holds geologic, hydrologic, and economic importance. As such, it is desirable to understand the history of the Paradox Basin in terms of geologic forcings, hydraulic fluxes, and fluid-flow reactions. I collected samples during field work in 2022 and aim to apply (U-Th)/Ne dating to better constrain the timing of mineralizing fluid flow in the region.
-
-<br style="line-height:3">
-
-<img src="./img/IODPExp405.JPG" alt="IODP Expedition 405 Group Photo">
-
-<h4>
-Japan Trench Seismicity and Shallow Slip
-</h4>
-
-&nbsp;&nbsp;&nbsp;&nbsp;In the Fall of 2024, I sailed on IODP Expedition 405 as an on-board sedimentologist. We drilled through the Japan Trench with the aim to recover core from the plate boundary fault, associated with the 2011 Tohoku-Oki earthquake. Post-cruise, I am using clay mineralogy and K/Ar dating techniques to refine seismic histories along the trench.
-
-<br style="line-height:3">
-
-<hr>
-
-<br style="line-height:3">
-
-<h3>
-Past Research
-</h3>
 
 <br style="line-height:3">
 
