@@ -6,23 +6,23 @@
 
 .card-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 24px;
     margin: 20px 0;
 }
 
-@media (max-width: 850px) {
+@media (max-width: 750px) {
     .card-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(1, minmax(0, 1fr));
     }
 }
-
+/*
 @media (max-width: 550px) {
     .card-grid {
         grid-template-columns: 1fr;
     }
 }
-
+*/
 /* The Code Cards */
 
 .code-card {
