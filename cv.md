@@ -126,30 +126,32 @@ Year | Award
 &emsp;<i> Community of Volunteer Educators, NYC </i><br>
 </p>
 
+<br style="line-height:1">
+
 <p><strong><u>Mentoring Experience</u></strong></p>
 
 <p>
 <b>Research Mentor</b> | 2026 <br>
 &emsp;<i> Undergraduate Research Intern, Barnard College </i><br>
-&emsp; Project: Characterization of fluid-associated fluorite and calcite from fault zones in the Mojave Desert
+&emsp; Project: Fluid-associated Fluorite and Calcite from Fault Zones in the Mojave Desert
 </p>
 
 <p>
 <b>Research Mentor</b> | 2026, Summer<br>
 &emsp;<i> REU Summer Intern, LDEO </i><br>
-&emsp; Project: Clay Mineralogy & K/Ar Geochronology of Pacific Plate sediment entering the Japan Trench
+&emsp; Project: Characterizing Pacific Plate Sediments Entering the Japan Trench
 </p>
 
 <p>
 <b>Research Mentor</b> | 2026, Summer<br>
 &emsp;<i> REU Summer Intern, LDEO </i><br>
-&emsp; Project: Clay Mineralogy and K/Ar Ages of sediments from Expedition 343 (JFAST)
+&emsp; Project: Fault Dating of Slip Zones from Expedition 343 (JFAST)
 </p>
 
 <p>
 <b>Research Mentor</b> | 2025 - 2026<br>
 &emsp;<i> Senior Thesis Student, Columbia University </i><br>
-&emsp; Thesis: Examining the Timing and Source of Fluorite Deposits along the Rio Grande Rift, New Mexico <br>  
+&emsp; Thesis: Timing and Source of Fluorite Deposits along the Rio Grande Rift <br>  
 </p>
 
 <br style="line-height:1">
