@@ -50,7 +50,38 @@ Research
 Education
 </h4>
 
-<div class = "code-grid">
+<div class = "card-grid">
+  <div class = "code-card">
+    <img src = "{{ '/img/code_projects/Safodcore.png' | relative_url }}" alt = "SAFOD screenshot" class = "card-image">
+    <div class = "card-content">
+      <div class = "code-tags">
+        <span class = "tag tag-html">HTML</span>
+        <span class = "tag tag-css">CSS</span>
+        <span class = "tag tag-javascript">JavaScript</span>
+      </div>
+      <h4>Explore the SAFOD Core</h4>
+      <p>A webapp to browse SAFOD core sections and available samples. Built as part of re-curation efforts alongside the new SAFOD project website.</p>
+      <div class = "project-links">
+        <a href = "https://github.com/JennaEverard/SAFODCore" target = "_blank">GitHub ↗</a>
+        <a href = "https://jennaeverard.github.io/SAFODCore/" target = "_blank">Application ↗</a>
+        <a href = "https://sites.google.com/tamu.edu/safod/home" target = "_blank">SAFOD ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <div class = "code-card">
+    <img src = "{{ '/img/code_projects/introgeo.png' | relative_url }}" alt = "Intro Geo exercise screenshot" class = "card-image">
+    <div class = "card-content">
+      <div class = "code-tags">
+        <span class = "tag tag-python">Python</span>
+      </div>
+      <h4>Intro Geo: Python Fundamentals and Big Data</h4>
+      <p>Coding exercises for UN2200: The Solid Earth, Columbia University's Introductory Geology Course</p>
+      <div class = "project-links">
+        <a href = "https://github.com/JennaEverard/ColumbiaIntroGeo/tree/main" target = "_blank">GitHub ↗</a>
+      </div>
+    </div>
+  </div>
 </div>
 
 <br style="line-height:3">
