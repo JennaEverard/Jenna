@@ -154,6 +154,11 @@ Year | Award
 &emsp; Thesis: Timing and Source of Fluorite Deposits along the Rio Grande Rift <br>  
 </p>
 
+<p>
+<b>Peer Mentor</b> | 2022 - 2023<br>
+&emsp;<i> Environmental Science Department, Barnard College </i><br>
+</p>
+
 <br style="line-height:1">
 
 <p><strong><u>Leadership & Community Involvement</u></strong></p>
